@@ -15,6 +15,7 @@ npx esbuild "$HERE/smoke-entry.ts" \
   --outfile="$OUT" \
   --alias:@engine="$LOLLY/engine/src" \
   --alias:@lolly-tools/core/host-v1="$LOLLY/packages/core/src/host-v1.ts" \
+  --alias:@lolly-tools/core/schema="$LOLLY/packages/core/schema" \
   --alias:@lolly-tools/core="$LOLLY/packages/core/src" \
   --loader:.json=json \
   --log-level=warning \
